@@ -4,6 +4,8 @@ Task context for OpenClaw, Grok Build, Hermes, and humans.
 
 FocusClaw is a local-first task app and REST API backed by SQLite. It gives humans a fast web interface while giving connected agents a structured task source of truth they can read, update, and coordinate through.
 
+![FocusClaw task dashboard showing projects, priorities, and task owners](docs/assets/focusclaw-hero.webp)
+
 ## Why FocusClaw Exists
 
 Most task tools are built for humans first. Agents can sometimes use them, but usually through brittle UI scraping, ad hoc notes, or one-off integrations.
